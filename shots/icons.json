@@ -1,0 +1,126 @@
+{
+  "390": {
+    "tiles": 36,
+    "sample": [
+      {
+        "icon": "solar solar-qr-code-bold-duotone",
+        "w": 22,
+        "h": 22,
+        "color": "rgb(31, 106, 60)",
+        "tint": "rgb(231, 243, 233)"
+      },
+      {
+        "icon": "solar solar-wallet-bold-duotone",
+        "w": 22,
+        "h": 22,
+        "color": "rgb(155, 83, 62)",
+        "tint": "rgb(248, 233, 227)"
+      },
+      {
+        "icon": "solar solar-bell-bold-duotone",
+        "w": 22,
+        "h": 22,
+        "color": "rgb(37, 106, 134)",
+        "tint": "rgb(227, 241, 246)"
+      },
+      {
+        "icon": "solar solar-users-group-rounded-bold-duotone",
+        "w": 21,
+        "h": 21,
+        "color": "rgb(31, 106, 60)",
+        "tint": "rgb(231, 243, 233)"
+      },
+      {
+        "icon": "solar solar-case-round-bold-duotone",
+        "w": 21,
+        "h": 21,
+        "color": "rgb(31, 106, 60)",
+        "tint": "rgb(231, 243, 233)"
+      },
+      {
+        "icon": "solar solar-user-heart-rounded-bold-duotone",
+        "w": 21,
+        "h": 21,
+        "color": "rgb(31, 106, 60)",
+        "tint": "rgb(231, 243, 233)"
+      },
+      {
+        "icon": "solar solar-qr-code-bold-duotone",
+        "w": 21,
+        "h": 21,
+        "color": "rgb(15, 110, 104)",
+        "tint": "rgb(223, 243, 239)"
+      },
+      {
+        "icon": "solar solar-clipboard-check-bold-duotone",
+        "w": 21,
+        "h": 21,
+        "color": "rgb(15, 110, 104)",
+        "tint": "rgb(223, 243, 239)"
+      }
+    ],
+    "emptyTiles": 0
+  },
+  "1440": {
+    "tiles": 36,
+    "sample": [
+      {
+        "icon": "solar solar-qr-code-bold-duotone",
+        "w": 22,
+        "h": 22,
+        "color": "rgb(31, 106, 60)",
+        "tint": "rgb(231, 243, 233)"
+      },
+      {
+        "icon": "solar solar-wallet-bold-duotone",
+        "w": 22,
+        "h": 22,
+        "color": "rgb(155, 83, 62)",
+        "tint": "rgb(248, 233, 227)"
+      },
+      {
+        "icon": "solar solar-bell-bold-duotone",
+        "w": 22,
+        "h": 22,
+        "color": "rgb(37, 106, 134)",
+        "tint": "rgb(227, 241, 246)"
+      },
+      {
+        "icon": "solar solar-users-group-rounded-bold-duotone",
+        "w": 21,
+        "h": 21,
+        "color": "rgb(31, 106, 60)",
+        "tint": "rgb(231, 243, 233)"
+      },
+      {
+        "icon": "solar solar-case-round-bold-duotone",
+        "w": 21,
+        "h": 21,
+        "color": "rgb(31, 106, 60)",
+        "tint": "rgb(231, 243, 233)"
+      },
+      {
+        "icon": "solar solar-user-heart-rounded-bold-duotone",
+        "w": 21,
+        "h": 21,
+        "color": "rgb(31, 106, 60)",
+        "tint": "rgb(231, 243, 233)"
+      },
+      {
+        "icon": "solar solar-qr-code-bold-duotone",
+        "w": 21,
+        "h": 21,
+        "color": "rgb(15, 110, 104)",
+        "tint": "rgb(223, 243, 239)"
+      },
+      {
+        "icon": "solar solar-clipboard-check-bold-duotone",
+        "w": 21,
+        "h": 21,
+        "color": "rgb(15, 110, 104)",
+        "tint": "rgb(223, 243, 239)"
+      }
+    ],
+    "emptyTiles": 0
+  }
+}

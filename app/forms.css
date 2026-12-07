@@ -1,0 +1,612 @@
+/* Next.js components use the existing ERP/mobile design tokens. */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+h1,
+h2,
+h3 {
+  font-weight: 800;
+}
+.button {
+  gap: 8px;
+}
+button,
+a,
+summary {
+  touch-action: manipulation;
+}
+.logo {
+  flex-shrink: 0;
+}
+.menu {
+  align-items: center;
+  justify-content: center;
+}
+.modules {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.price {
+  font-size: 28px;
+}
+.billing-switch {
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+  width: fit-content;
+  margin: 0 auto 36px;
+  padding: 5px;
+  background: var(--mint);
+  border-radius: 11px;
+}
+.billing-switch button {
+  border: 0;
+  background: transparent;
+  padding: 11px 18px;
+  border-radius: 7px;
+  color: var(--muted);
+  font-size: 12px;
+}
+.billing-switch button[aria-pressed="true"] {
+  background: var(--card);
+  color: var(--primary);
+  box-shadow: 0 3px 9px #16351b10;
+}
+.billing-switch span {
+  font-size: 9px;
+  margin-left: 6px;
+  color: var(--accent);
+}
+.registration-page,
+.utility-page {
+  background:
+    radial-gradient(ellipse at 20% 0, #e5f1e5a0, transparent 65%), var(--soft);
+  padding: 58px 0 80px;
+  min-height: 70vh;
+}
+.registration-wrap {
+  max-width: 1100px;
+}
+.registration-page .heading {
+  margin-bottom: 28px;
+}
+.registration-page h1,
+.utility-page h1 {
+  font-size: 36px;
+  letter-spacing: -1.2px;
+  margin: 16px 0;
+}
+.back-link {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  width: fit-content;
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+.registration-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 275px;
+  gap: 25px;
+  align-items: start;
+}
+.registration-form {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 32px;
+  min-width: 0;
+}
+.registration-form fieldset {
+  min-width: 0;
+  border: 0;
+  border-bottom: 1px solid var(--border);
+  margin: 0 0 28px;
+  padding: 0 0 28px;
+}
+.registration-form legend {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 0;
+  margin-bottom: 22px;
+  width: 100%;
+}
+.registration-form legend > span {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  background: var(--mint);
+  color: var(--primary);
+  font-size: 11px;
+}
+.registration-form legend small {
+  font-size: 10px;
+  font-weight: 400;
+  color: var(--muted);
+}
+.plan-picker {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 7px;
+}
+.plan-picker label {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  text-align: center;
+  padding: 12px 4px;
+  position: relative;
+  cursor: pointer;
+}
+.plan-picker label.selected {
+  border-color: var(--accent);
+  background: var(--mint);
+  box-shadow: 0 0 0 1px var(--accent);
+}
+.plan-picker input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+.plan-picker label:focus-within {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+.plan-picker b {
+  font-size: 10px;
+  display: block;
+}
+.plan-picker small {
+  font-size: 8px;
+  color: var(--muted);
+  display: block;
+  margin-top: 5px;
+}
+.billing-radios {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  margin-top: 20px;
+  font-size: 11px;
+  flex-wrap: wrap;
+}
+.billing-radios > span {
+  color: var(--muted);
+}
+.billing-radios label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+input[type="radio"] {
+  accent-color: var(--accent);
+  width: 14px;
+  height: 14px;
+}
+.field-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px 16px;
+}
+.field {
+  min-width: 0;
+}
+.field.full {
+  grid-column: 1/-1;
+}
+.field > label {
+  display: block;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 7px;
+}
+.field label > span {
+  color: var(--accent);
+}
+.field label .optional {
+  font-weight: 400;
+  color: var(--muted);
+  text-transform: none;
+}
+.field input:not([type="file"]),
+.field select,
+.field textarea {
+  width: 100%;
+  min-width: 0;
+  min-height: 42px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  border-radius: 8px;
+  padding: 10px 12px;
+  font: inherit;
+  font-size: 12px;
+  outline: none;
+}
+.field textarea {
+  resize: vertical;
+}
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px #408f4a18;
+}
+.field [aria-invalid="true"] {
+  border-color: #b42318 !important;
+}
+.field small {
+  display: block;
+  font-size: 10px;
+  color: var(--muted);
+  line-height: 1.7;
+  margin-top: 6px;
+}
+.field .field-error,
+.field-error {
+  color: #b42318;
+  font-size: 11px;
+}
+.dark .field-error {
+  color: #ffb4aa;
+}
+.input-suffix {
+  display: flex;
+  min-width: 0;
+}
+.input-suffix input {
+  border-radius: 8px 0 0 8px !important;
+}
+.input-suffix > span {
+  display: flex;
+  align-items: center;
+  padding: 0 11px;
+  background: var(--soft);
+  color: var(--muted);
+  font-size: 11px;
+  border: 1px solid var(--border);
+  border-left: 0;
+  border-radius: 0 8px 8px 0;
+}
+.logo-upload {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px;
+  border: 1px dashed var(--border);
+  border-radius: 10px;
+  background: var(--soft);
+}
+.logo-upload > svg {
+  color: var(--accent);
+  flex-shrink: 0;
+}
+.logo-upload > img {
+  border-radius: 10px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+.logo-upload > div {
+  min-width: 0;
+}
+.logo-upload input {
+  font-size: 11px;
+  width: 100%;
+  color: var(--muted);
+}
+.logo-upload input::file-selector-button {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  padding: 7px 9px;
+  color: var(--text);
+  font-size: 10px;
+  cursor: pointer;
+  margin-right: 9px;
+}
+.remove-logo {
+  display: block;
+  font-size: 10px;
+  color: var(--primary);
+  text-decoration: underline;
+  background: none;
+  border: 0;
+  padding: 6px 0 0;
+}
+.password-help {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: center;
+  margin-top: 13px;
+}
+.password-help small {
+  font-size: 10px;
+  color: var(--muted);
+}
+.show-password {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 10px;
+  white-space: nowrap;
+  border: 0;
+  background: transparent;
+  color: var(--primary);
+}
+.form-notice {
+  display: flex;
+  gap: 11px;
+  align-items: flex-start;
+  background: var(--mint);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px;
+  margin-bottom: 18px;
+}
+.form-notice > svg {
+  flex-shrink: 0;
+  color: var(--accent);
+  margin-top: 2px;
+}
+.form-notice p {
+  font-size: 11px;
+  line-height: 1.8;
+}
+.form-notice b {
+  color: var(--text);
+}
+.submit-button {
+  width: 100%;
+}
+.registration-form > .field-error {
+  margin-top: 13px;
+}
+.registration-summary {
+  position: sticky;
+  top: 100px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 17px;
+  padding: 25px;
+}
+.registration-summary h2 {
+  font-size: 26px;
+  margin: 19px 0 13px;
+}
+.registration-summary > strong {
+  font-size: 27px;
+  letter-spacing: -1px;
+}
+.registration-summary > p {
+  font-size: 11px;
+  margin: 5px 0;
+}
+.registration-summary ul {
+  list-style: none;
+  padding: 20px 0;
+  border-block: 1px solid var(--border);
+  margin: 20px 0;
+}
+.registration-summary li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 10px;
+  margin: 12px 0;
+}
+.registration-summary svg {
+  color: var(--accent);
+  flex-shrink: 0;
+}
+.registration-summary > small {
+  font-size: 10px;
+  color: var(--muted);
+  display: block;
+}
+.registration-summary > a {
+  font-size: 11px;
+  color: var(--primary);
+  display: block;
+  margin-top: 20px;
+  font-weight: 600;
+}
+.review-success {
+  display: flex;
+  gap: 16px;
+  margin-top: 25px;
+  padding: 25px;
+  background: var(--mint);
+  border: 1px solid var(--accent);
+  border-radius: 15px;
+  scroll-margin-top: 110px;
+}
+.review-success > svg {
+  color: var(--accent);
+  flex-shrink: 0;
+}
+.review-success h2 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+.review-success p {
+  font-size: 12px;
+  margin-top: 9px;
+}
+.utility-card {
+  max-width: 600px;
+  margin: auto;
+  border: 1px solid var(--border);
+  background: var(--card);
+  border-radius: 22px;
+  padding: 38px;
+}
+.utility-card h1 {
+  font-size: 34px;
+}
+.utility-card > p {
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 25px;
+}
+.utility-card .field {
+  margin-top: 20px;
+}
+.utility-card .button {
+  margin-top: 22px;
+}
+.utility-card .back-link {
+  margin-top: 25px;
+}
+.contact-options {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.utility-note {
+  border: 1px solid var(--border);
+  background: var(--soft);
+  padding: 17px;
+  border-radius: 10px;
+  color: var(--muted);
+  font-size: 12px;
+}
+.dark .registration-page,
+.dark .utility-page {
+  background: var(--soft);
+}
+@media (max-width: 1000px) {
+  .registration-layout {
+    grid-template-columns: minmax(0, 1fr) 240px;
+    gap: 18px;
+  }
+  .registration-form {
+    padding: 25px;
+  }
+  .plan-picker {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .modules {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .registration-summary {
+    padding: 21px;
+  }
+}
+@media (max-width: 760px) {
+  .menu {
+    display: flex;
+  }
+  .modules {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .registration-layout {
+    display: flex;
+    flex-direction: column;
+  }
+  .registration-form {
+    width: 100%;
+  }
+  .registration-summary {
+    position: static;
+    width: 100%;
+    order: -1;
+  }
+  .registration-summary ul {
+    display: none;
+  }
+  .registration-summary > small {
+    margin-top: 12px;
+  }
+  .registration-summary > a {
+    margin-top: 12px;
+  }
+  .registration-summary h2 {
+    display: inline-block;
+    margin: 10px 15px 0 0;
+    font-size: 23px;
+  }
+  .registration-summary > .pill {
+    display: block;
+    width: fit-content;
+  }
+  .registration-summary > strong {
+    font-size: 24px;
+  }
+  .registration-page {
+    padding-top: 35px;
+  }
+  .plan-picker {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+  .price {
+    font-size: 26px;
+  }
+}
+@media (max-width: 480px) {
+  .registration-form {
+    padding: 22px 17px;
+  }
+  .registration-page h1 {
+    font-size: 30px;
+  }
+  .field-grid {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+  .field.full {
+    grid-column: auto;
+  }
+  .plan-picker {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .plan-picker label {
+    padding: 13px 6px;
+  }
+  .password-help {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .logo-upload {
+    padding: 12px;
+    gap: 10px;
+  }
+  .utility-card {
+    padding: 26px 21px;
+  }
+  .utility-card h1 {
+    font-size: 29px;
+  }
+  .review-success {
+    padding: 18px;
+    gap: 10px;
+  }
+  .review-success h2 {
+    font-size: 19px;
+  }
+  .billing-radios {
+    gap: 12px;
+  }
+  .billing-switch button {
+    padding: 10px 13px;
+  }
+  .registration-summary {
+    padding: 18px;
+  }
+  .registration-form legend {
+    font-size: 13px;
+    flex-wrap: wrap;
+  }
+  .price {
+    font-size: 24px;
+  }
+}

@@ -1,0 +1,506 @@
+{
+  "390": {
+    "vw": 390,
+    "docHeight": 14095,
+    "scrollWidth": 390,
+    "sections": [
+      {
+        "cls": "home-hero",
+        "top": 73,
+        "height": 1103,
+        "width": 390
+      },
+      {
+        "cls": "metrics-band",
+        "top": 1176,
+        "height": 223,
+        "width": 390
+      },
+      {
+        "cls": "home-section features-section",
+        "top": 1399,
+        "height": 1900,
+        "width": 390
+      },
+      {
+        "cls": "home-section modules-section",
+        "top": 3299,
+        "height": 3374,
+        "width": 390
+      },
+      {
+        "cls": "home-section roles-section",
+        "top": 6673,
+        "height": 1781,
+        "width": 390
+      },
+      {
+        "cls": "home-section steps-section",
+        "top": 8453,
+        "height": 894,
+        "width": 390
+      },
+      {
+        "cls": "home-section pricing-section",
+        "top": 9347,
+        "height": 2468,
+        "width": 390
+      },
+      {
+        "cls": "home-section faq-section",
+        "top": 11816,
+        "height": 888,
+        "width": 390
+      },
+      {
+        "cls": "cta-band",
+        "top": 12704,
+        "height": 491,
+        "width": 390
+      }
+    ],
+    "offenders": [],
+    "targets": [],
+    "headingFont": "geist, \"geist Fallback\", inter, \"inter Fallback\", sans-serif / 48.75px",
+    "h1Count": 1,
+    "h2Count": 7,
+    "heroCopyHeight": 445,
+    "heroLines": 3,
+    "cardRadii": [
+      "22px",
+      "16px"
+    ]
+  },
+  "768": {
+    "vw": 768,
+    "docHeight": 11610,
+    "scrollWidth": 768,
+    "sections": [
+      {
+        "cls": "home-hero",
+        "top": 73,
+        "height": 989,
+        "width": 768
+      },
+      {
+        "cls": "metrics-band",
+        "top": 1062,
+        "height": 230,
+        "width": 768
+      },
+      {
+        "cls": "home-section features-section",
+        "top": 1292,
+        "height": 1821,
+        "width": 768
+      },
+      {
+        "cls": "home-section modules-section",
+        "top": 3113,
+        "height": 3031,
+        "width": 768
+      },
+      {
+        "cls": "home-section roles-section",
+        "top": 6144,
+        "height": 1126,
+        "width": 768
+      },
+      {
+        "cls": "home-section steps-section",
+        "top": 7270,
+        "height": 807,
+        "width": 768
+      },
+      {
+        "cls": "home-section pricing-section",
+        "top": 8077,
+        "height": 1527,
+        "width": 768
+      },
+      {
+        "cls": "home-section faq-section",
+        "top": 9604,
+        "height": 868,
+        "width": 768
+      },
+      {
+        "cls": "cta-band",
+        "top": 10472,
+        "height": 442,
+        "width": 768
+      }
+    ],
+    "offenders": [],
+    "targets": [],
+    "headingFont": "geist, \"geist Fallback\", inter, \"inter Fallback\", sans-serif / 44px",
+    "h1Count": 1,
+    "h2Count": 7,
+    "heroCopyHeight": 350,
+    "heroLines": 3,
+    "cardRadii": [
+      "22px",
+      "16px"
+    ]
+  },
+  "820": {
+    "vw": 820,
+    "docHeight": 10522,
+    "scrollWidth": 820,
+    "sections": [
+      {
+        "cls": "home-hero",
+        "top": 73,
+        "height": 983,
+        "width": 820
+      },
+      {
+        "cls": "metrics-band",
+        "top": 1056,
+        "height": 158,
+        "width": 820
+      },
+      {
+        "cls": "home-section features-section",
+        "top": 1215,
+        "height": 1821,
+        "width": 820
+      },
+      {
+        "cls": "home-section modules-section",
+        "top": 3036,
+        "height": 2247,
+        "width": 820
+      },
+      {
+        "cls": "home-section roles-section",
+        "top": 5283,
+        "height": 1126,
+        "width": 820
+      },
+      {
+        "cls": "home-section steps-section",
+        "top": 6409,
+        "height": 596,
+        "width": 820
+      },
+      {
+        "cls": "home-section pricing-section",
+        "top": 7004,
+        "height": 1527,
+        "width": 820
+      },
+      {
+        "cls": "home-section faq-section",
+        "top": 8531,
+        "height": 868,
+        "width": 820
+      },
+      {
+        "cls": "cta-band",
+        "top": 9399,
+        "height": 449,
+        "width": 820
+      }
+    ],
+    "offenders": [],
+    "targets": [],
+    "headingFont": "geist, \"geist Fallback\", inter, \"inter Fallback\", sans-serif / 44px",
+    "h1Count": 1,
+    "h2Count": 7,
+    "heroCopyHeight": 350,
+    "heroLines": 3,
+    "cardRadii": [
+      "22px",
+      "16px"
+    ]
+  },
+  "900": {
+    "vw": 900,
+    "docHeight": 10461,
+    "scrollWidth": 900,
+    "sections": [
+      {
+        "cls": "home-hero",
+        "top": 73,
+        "height": 986,
+        "width": 900
+      },
+      {
+        "cls": "metrics-band",
+        "top": 1059,
+        "height": 147,
+        "width": 900
+      },
+      {
+        "cls": "home-section features-section",
+        "top": 1206,
+        "height": 1747,
+        "width": 900
+      },
+      {
+        "cls": "home-section modules-section",
+        "top": 2953,
+        "height": 2249,
+        "width": 900
+      },
+      {
+        "cls": "home-section roles-section",
+        "top": 5201,
+        "height": 1128,
+        "width": 900
+      },
+      {
+        "cls": "home-section steps-section",
+        "top": 6329,
+        "height": 598,
+        "width": 900
+      },
+      {
+        "cls": "home-section pricing-section",
+        "top": 6927,
+        "height": 1529,
+        "width": 900
+      },
+      {
+        "cls": "home-section faq-section",
+        "top": 8456,
+        "height": 868,
+        "width": 900
+      },
+      {
+        "cls": "cta-band",
+        "top": 9324,
+        "height": 463,
+        "width": 900
+      }
+    ],
+    "offenders": [],
+    "targets": [],
+    "headingFont": "geist, \"geist Fallback\", inter, \"inter Fallback\", sans-serif / 45px",
+    "h1Count": 1,
+    "h2Count": 7,
+    "heroCopyHeight": 353,
+    "heroLines": 3,
+    "cardRadii": [
+      "22px",
+      "16px"
+    ]
+  },
+  "980": {
+    "vw": 980,
+    "docHeight": 8442,
+    "scrollWidth": 980,
+    "sections": [
+      {
+        "cls": "home-hero",
+        "top": 73,
+        "height": 828,
+        "width": 980
+      },
+      {
+        "cls": "metrics-band",
+        "top": 901,
+        "height": 155,
+        "width": 980
+      },
+      {
+        "cls": "home-section features-section",
+        "top": 1056,
+        "height": 921,
+        "width": 980
+      },
+      {
+        "cls": "home-section modules-section",
+        "top": 1977,
+        "height": 2199,
+        "width": 980
+      },
+      {
+        "cls": "home-section roles-section",
+        "top": 4176,
+        "height": 805,
+        "width": 980
+      },
+      {
+        "cls": "home-section steps-section",
+        "top": 4981,
+        "height": 561,
+        "width": 980
+      },
+      {
+        "cls": "home-section pricing-section",
+        "top": 5542,
+        "height": 1470,
+        "width": 980
+      },
+      {
+        "cls": "home-section faq-section",
+        "top": 7012,
+        "height": 633,
+        "width": 980
+      },
+      {
+        "cls": "cta-band",
+        "top": 7644,
+        "height": 329,
+        "width": 980
+      }
+    ],
+    "offenders": [],
+    "targets": [],
+    "headingFont": "geist, \"geist Fallback\", inter, \"inter Fallback\", sans-serif / 49px",
+    "h1Count": 1,
+    "h2Count": 7,
+    "heroCopyHeight": 392,
+    "heroLines": 3,
+    "cardRadii": [
+      "22px",
+      "16px"
+    ]
+  },
+  "1024": {
+    "vw": 1024,
+    "docHeight": 8378,
+    "scrollWidth": 1024,
+    "sections": [
+      {
+        "cls": "home-hero",
+        "top": 73,
+        "height": 696,
+        "width": 1024
+      },
+      {
+        "cls": "metrics-band",
+        "top": 769,
+        "height": 161,
+        "width": 1024
+      },
+      {
+        "cls": "home-section features-section",
+        "top": 930,
+        "height": 928,
+        "width": 1024
+      },
+      {
+        "cls": "home-section modules-section",
+        "top": 1858,
+        "height": 2208,
+        "width": 1024
+      },
+      {
+        "cls": "home-section roles-section",
+        "top": 4066,
+        "height": 815,
+        "width": 1024
+      },
+      {
+        "cls": "home-section steps-section",
+        "top": 4881,
+        "height": 571,
+        "width": 1024
+      },
+      {
+        "cls": "home-section pricing-section",
+        "top": 5453,
+        "height": 1480,
+        "width": 1024
+      },
+      {
+        "cls": "home-section faq-section",
+        "top": 6933,
+        "height": 640,
+        "width": 1024
+      },
+      {
+        "cls": "cta-band",
+        "top": 7572,
+        "height": 337,
+        "width": 1024
+      }
+    ],
+    "offenders": [],
+    "targets": [],
+    "headingFont": "geist, \"geist Fallback\", inter, \"inter Fallback\", sans-serif / 51.2px",
+    "h1Count": 1,
+    "h2Count": 7,
+    "heroCopyHeight": 399,
+    "heroLines": 3,
+    "cardRadii": [
+      "22px",
+      "16px"
+    ]
+  },
+  "1440": {
+    "vw": 1440,
+    "docHeight": 8407,
+    "scrollWidth": 1440,
+    "sections": [
+      {
+        "cls": "home-hero",
+        "top": 73,
+        "height": 828,
+        "width": 1440
+      },
+      {
+        "cls": "metrics-band",
+        "top": 901,
+        "height": 198,
+        "width": 1440
+      },
+      {
+        "cls": "home-section features-section",
+        "top": 1099,
+        "height": 1024,
+        "width": 1440
+      },
+      {
+        "cls": "home-section modules-section",
+        "top": 2123,
+        "height": 1850,
+        "width": 1440
+      },
+      {
+        "cls": "home-section roles-section",
+        "top": 3973,
+        "height": 962,
+        "width": 1440
+      },
+      {
+        "cls": "home-section steps-section",
+        "top": 4935,
+        "height": 718,
+        "width": 1440
+      },
+      {
+        "cls": "home-section pricing-section",
+        "top": 5653,
+        "height": 1207,
+        "width": 1440
+      },
+      {
+        "cls": "home-section faq-section",
+        "top": 6859,
+        "height": 706,
+        "width": 1440
+      },
+      {
+        "cls": "cta-band",
+        "top": 7566,
+        "height": 418,
+        "width": 1440
+      }
+    ],
+    "offenders": [],
+    "targets": [],
+    "headingFont": "geist, \"geist Fallback\", inter, \"inter Fallback\", sans-serif / 72px",
+    "h1Count": 1,
+    "h2Count": 7,
+    "heroCopyHeight": 460,
+    "heroLines": 3,
+    "cardRadii": [
+      "22px",
+      "16px"
+    ]
+  }
+}

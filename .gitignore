@@ -1,0 +1,8 @@
+node_modules/
+.next/
+.env*
+!.env.example
+*.tsbuildinfo
+.video-analysis-tools/
+video-review/
+.sites-runtime/

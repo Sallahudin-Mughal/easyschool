@@ -1,0 +1,298 @@
+{
+  "report": {
+    "320": {
+      "vw": 320,
+      "docHeight": 2565,
+      "scrollWidth": 320,
+      "offenders": [],
+      "targets": [],
+      "h1": "Talk to us.",
+      "h2": "Tell us about your school.",
+      "h1EmColor": "rgb(248, 163, 44)",
+      "amber": "#f8a32c",
+      "heroCols": "288px",
+      "wrapWidth": {
+        "left": 14,
+        "width": 292
+      },
+      "cardWidth": {
+        "left": 14,
+        "width": 292
+      },
+      "introAlign": "center",
+      "cardBg": "rgb(245, 248, 243)",
+      "formGrid": "258px",
+      "inputMinHeight": "48px",
+      "autoWidth": 258,
+      "hasSteps": false,
+      "hasMessage": false,
+      "heroButton": null,
+      "formButton": {
+        "text": "Book a demo",
+        "shadow": "rgb(255, 246, 216) 0px 1px 0px 0px inset, rgba(178, 111, 13, 0.35) 0px -3px 0px 0px inset, rgb(196, 124, 15) 0px 4px 0px 0px, rgba(150, 98, 12, 0.66) 0px 14px 24px -14px",
+        "h": 52,
+        "background": "linear-gradient(rgb(255, 182, 72) 0%, rgb(248, 163, 44) 52%, rgb(235, 148, 28) 100%)",
+        "color": "rgb(23, 61, 45)",
+        "fontWeight": "700"
+      },
+      "contactText": "CONTACT\nTalk to us.\n\nTell us about your school and we will show you how EasySchool works — the modules, the roles, and the calm behind the scenes.\n\nBOOK A DEMO\nTell us about your school.\n\nFill in your details and our team will reach out to plan a demo at a time that suits you.\n\nFULL NAME *\nEMAIL *\nPHONE NUMBER *\nCITY *\nSCHOOL NAME *\nBook a demo\nAll fields required. Your details go straight to our team.",
+      "dark": false
+    },
+    "360": {
+      "vw": 360,
+      "docHeight": 2563,
+      "scrollWidth": 360,
+      "offenders": [],
+      "targets": [],
+      "h1": "Talk to us.",
+      "h2": "Tell us about your school.",
+      "h1EmColor": "rgb(248, 163, 44)",
+      "amber": "#f8a32c",
+      "heroCols": "328px",
+      "wrapWidth": {
+        "left": 14,
+        "width": 332
+      },
+      "cardWidth": {
+        "left": 14,
+        "width": 332
+      },
+      "introAlign": "center",
+      "cardBg": "rgb(245, 248, 243)",
+      "formGrid": "298px",
+      "inputMinHeight": "48px",
+      "autoWidth": 298,
+      "hasSteps": false,
+      "hasMessage": false,
+      "heroButton": null,
+      "formButton": {
+        "text": "Book a demo",
+        "shadow": "rgb(255, 246, 216) 0px 1px 0px 0px inset, rgba(178, 111, 13, 0.35) 0px -3px 0px 0px inset, rgb(196, 124, 15) 0px 4px 0px 0px, rgba(150, 98, 12, 0.66) 0px 14px 24px -14px",
+        "h": 52,
+        "background": "linear-gradient(rgb(255, 182, 72) 0%, rgb(248, 163, 44) 52%, rgb(235, 148, 28) 100%)",
+        "color": "rgb(23, 61, 45)",
+        "fontWeight": "700"
+      },
+      "contactText": "CONTACT\nTalk to us.\n\nTell us about your school and we will show you how EasySchool works — the modules, the roles, and the calm behind the scenes.\n\nBOOK A DEMO\nTell us about your school.\n\nFill in your details and our team will reach out to plan a demo at a time that suits you.\n\nFULL NAME *\nEMAIL *\nPHONE NUMBER *\nCITY *\nSCHOOL NAME *\nBook a demo\nAll fields required. Your details go straight to our team.",
+      "dark": false
+    },
+    "390": {
+      "vw": 390,
+      "docHeight": 2545,
+      "scrollWidth": 390,
+      "offenders": [],
+      "targets": [],
+      "h1": "Talk to us.",
+      "h2": "Tell us about your school.",
+      "h1EmColor": "rgb(248, 163, 44)",
+      "amber": "#f8a32c",
+      "heroCols": "358px",
+      "wrapWidth": {
+        "left": 14,
+        "width": 362
+      },
+      "cardWidth": {
+        "left": 14,
+        "width": 362
+      },
+      "introAlign": "center",
+      "cardBg": "rgb(245, 248, 243)",
+      "formGrid": "328px",
+      "inputMinHeight": "48px",
+      "autoWidth": 328,
+      "hasSteps": false,
+      "hasMessage": false,
+      "heroButton": null,
+      "formButton": {
+        "text": "Book a demo",
+        "shadow": "rgb(255, 246, 216) 0px 1px 0px 0px inset, rgba(178, 111, 13, 0.35) 0px -3px 0px 0px inset, rgb(196, 124, 15) 0px 4px 0px 0px, rgba(150, 98, 12, 0.66) 0px 14px 24px -14px",
+        "h": 52,
+        "background": "linear-gradient(rgb(255, 182, 72) 0%, rgb(248, 163, 44) 52%, rgb(235, 148, 28) 100%)",
+        "color": "rgb(23, 61, 45)",
+        "fontWeight": "700"
+      },
+      "contactText": "CONTACT\nTalk to us.\n\nTell us about your school and we will show you how EasySchool works — the modules, the roles, and the calm behind the scenes.\n\nBOOK A DEMO\nTell us about your school.\n\nFill in your details and our team will reach out to plan a demo at a time that suits you.\n\nFULL NAME *\nEMAIL *\nPHONE NUMBER *\nCITY *\nSCHOOL NAME *\nBook a demo\nAll fields required. Your details go straight to our team.",
+      "dark": false
+    },
+    "768": {
+      "vw": 768,
+      "docHeight": 2126,
+      "scrollWidth": 768,
+      "offenders": [],
+      "targets": [],
+      "h1": "Talk to us.",
+      "h2": "Tell us about your school.",
+      "h1EmColor": "rgb(248, 163, 44)",
+      "amber": "#f8a32c",
+      "heroCols": "728px",
+      "wrapWidth": {
+        "left": 34,
+        "width": 700
+      },
+      "cardWidth": {
+        "left": 34,
+        "width": 700
+      },
+      "introAlign": "center",
+      "cardBg": "rgb(245, 248, 243)",
+      "formGrid": "310.281px 310.281px",
+      "inputMinHeight": "48px",
+      "autoWidth": 208,
+      "hasSteps": false,
+      "hasMessage": false,
+      "heroButton": null,
+      "formButton": {
+        "text": "Book a demo",
+        "shadow": "rgb(255, 246, 216) 0px 1px 0px 0px inset, rgba(178, 111, 13, 0.35) 0px -3px 0px 0px inset, rgb(196, 124, 15) 0px 4px 0px 0px, rgba(150, 98, 12, 0.66) 0px 14px 24px -14px",
+        "h": 52,
+        "background": "linear-gradient(rgb(255, 182, 72) 0%, rgb(248, 163, 44) 52%, rgb(235, 148, 28) 100%)",
+        "color": "rgb(23, 61, 45)",
+        "fontWeight": "700"
+      },
+      "contactText": "CONTACT\nTalk to us.\n\nTell us about your school and we will show you how EasySchool works — the modules, the roles, and the calm behind the scenes.\n\nBOOK A DEMO\nTell us about your school.\n\nFill in your details and our team will reach out to plan a demo at a time that suits you.\n\nFULL NAME *\nEMAIL *\nPHONE NUMBER *\nCITY *\nSCHOOL NAME *\nBook a demo\nAll fields required. Your details go straight to our team.",
+      "dark": false
+    },
+    "1024": {
+      "vw": 1024,
+      "docHeight": 1789,
+      "scrollWidth": 1024,
+      "offenders": [],
+      "targets": [],
+      "h1": "Talk to us.",
+      "h2": "Tell us about your school.",
+      "h1EmColor": "rgb(248, 163, 44)",
+      "amber": "#f8a32c",
+      "heroCols": "617.328px 297.234px",
+      "wrapWidth": {
+        "left": 162,
+        "width": 700
+      },
+      "cardWidth": {
+        "left": 162,
+        "width": 700
+      },
+      "introAlign": "center",
+      "cardBg": "rgb(245, 248, 243)",
+      "formGrid": "300.047px 300.047px",
+      "inputMinHeight": "48px",
+      "autoWidth": 208,
+      "hasSteps": false,
+      "hasMessage": false,
+      "heroButton": null,
+      "formButton": {
+        "text": "Book a demo",
+        "shadow": "rgb(255, 246, 216) 0px 1px 0px 0px inset, rgba(178, 111, 13, 0.35) 0px -3px 0px 0px inset, rgb(196, 124, 15) 0px 4px 0px 0px, rgba(150, 98, 12, 0.66) 0px 14px 24px -14px",
+        "h": 52,
+        "background": "linear-gradient(rgb(255, 182, 72) 0%, rgb(248, 163, 44) 52%, rgb(235, 148, 28) 100%)",
+        "color": "rgb(23, 61, 45)",
+        "fontWeight": "700"
+      },
+      "contactText": "CONTACT\nTalk to us.\n\nTell us about your school and we will show you how EasySchool works — the modules, the roles, and the calm behind the scenes.\n\nBOOK A DEMO\nTell us about your school.\n\nFill in your details and our team will reach out to plan a demo at a time that suits you.\n\nFULL NAME *\nEMAIL *\nPHONE NUMBER *\nCITY *\nSCHOOL NAME *\nBook a demo\nAll fields required. Your details go straight to our team.",
+      "dark": false
+    },
+    "1440": {
+      "vw": 1440,
+      "docHeight": 1901,
+      "scrollWidth": 1440,
+      "offenders": [],
+      "targets": [],
+      "h1": "Talk to us.",
+      "h2": "Tell us about your school.",
+      "h1EmColor": "rgb(248, 163, 44)",
+      "amber": "#f8a32c",
+      "heroCols": "765.172px 368.438px",
+      "wrapWidth": {
+        "left": 370,
+        "width": 700
+      },
+      "cardWidth": {
+        "left": 370,
+        "width": 700
+      },
+      "introAlign": "center",
+      "cardBg": "rgb(245, 248, 243)",
+      "formGrid": "299px 299px",
+      "inputMinHeight": "48px",
+      "autoWidth": 208,
+      "hasSteps": false,
+      "hasMessage": false,
+      "heroButton": null,
+      "formButton": {
+        "text": "Book a demo",
+        "shadow": "rgb(255, 246, 216) 0px 1px 0px 0px inset, rgba(178, 111, 13, 0.35) 0px -3px 0px 0px inset, rgb(196, 124, 15) 0px 4px 0px 0px, rgba(150, 98, 12, 0.66) 0px 14px 24px -14px",
+        "h": 52,
+        "background": "linear-gradient(rgb(255, 182, 72) 0%, rgb(248, 163, 44) 52%, rgb(235, 148, 28) 100%)",
+        "color": "rgb(23, 61, 45)",
+        "fontWeight": "700"
+      },
+      "contactText": "CONTACT\nTalk to us.\n\nTell us about your school and we will show you how EasySchool works — the modules, the roles, and the calm behind the scenes.\n\nBOOK A DEMO\nTell us about your school.\n\nFill in your details and our team will reach out to plan a demo at a time that suits you.\n\nFULL NAME *\nEMAIL *\nPHONE NUMBER *\nCITY *\nSCHOOL NAME *\nBook a demo\nAll fields required. Your details go straight to our team.",
+      "dark": false
+    },
+    "darkMode": {
+      "vw": 390,
+      "docHeight": 2545,
+      "scrollWidth": 390,
+      "offenders": [],
+      "targets": [],
+      "h1": "Talk to us.",
+      "h2": "Tell us about your school.",
+      "h1EmColor": "rgb(248, 163, 44)",
+      "amber": "#f8a32c",
+      "heroCols": "358px",
+      "wrapWidth": {
+        "left": 14,
+        "width": 362
+      },
+      "cardWidth": {
+        "left": 14,
+        "width": 362
+      },
+      "introAlign": "center",
+      "cardBg": "rgb(20, 37, 27)",
+      "formGrid": "328px",
+      "inputMinHeight": "48px",
+      "autoWidth": 328,
+      "hasSteps": false,
+      "hasMessage": false,
+      "heroButton": null,
+      "formButton": {
+        "text": "Book a demo",
+        "shadow": "rgb(255, 246, 216) 0px 1px 0px 0px inset, rgba(178, 111, 13, 0.35) 0px -3px 0px 0px inset, rgb(196, 124, 15) 0px 4px 0px 0px, rgba(150, 98, 12, 0.66) 0px 14px 24px -14px",
+        "h": 52,
+        "background": "linear-gradient(rgb(255, 182, 72) 0%, rgb(248, 163, 44) 52%, rgb(235, 148, 28) 100%)",
+        "color": "rgb(23, 61, 45)",
+        "fontWeight": "700"
+      },
+      "contactText": "CONTACT\nTalk to us.\n\nTell us about your school and we will show you how EasySchool works — the modules, the roles, and the calm behind the scenes.\n\nBOOK A DEMO\nTell us about your school.\n\nFill in your details and our team will reach out to plan a demo at a time that suits you.\n\nFULL NAME *\nEMAIL *\nPHONE NUMBER *\nCITY *\nSCHOOL NAME *\nBook a demo\nAll fields required. Your details go straight to our team.",
+      "dark": true
+    }
+  },
+  "invalid": {
+    "errors": [
+      "Enter your full name.",
+      "Enter a valid email address.",
+      "Enter a phone number we can reach you on.",
+      "Enter your city.",
+      "Enter your school name."
+    ],
+    "invalidFields": 5,
+    "active": "fullName",
+    "success": false
+  },
+  "valid": {
+    "success": true,
+    "heading": "Thanks, Ayesha.",
+    "text": "Your demo request is ready. This local preview does not send enquiries yet — the sales inbox will be connected before launch."
+  },
+  "home": {
+    "text": "Book a demo",
+    "href": "/contact",
+    "className": "button button-3d",
+    "shadow": "rgb(255, 246, 216) 0px 1px 0px 0px inset, rgba(178, 111, 13, 0.35) 0px -3px 0px 0px inset, rgb(196, 124, 15) 0px 4px 0px 0px, rgba(150, 98, 12, 0.66) 0px 14px 24px -14px",
+    "transform": "matrix(1, 0, 0, 1, 0, -1)",
+    "background": "linear-gradient(rgb(255, 182, 72) 0%, rgb(248, 163, 44) 52%, rgb(235, 148, 28) 100%)",
+    "color": "rgb(23, 61, 45)",
+    "scrollWidth": 1440,
+    "vw": 1440
+  }
+}
