@@ -8,8 +8,10 @@ import {
 } from "@/components/icons";
 import {
   ANDROID_APK_DOWNLOAD_URL,
+  ANDROID_APK_FILE_NAME,
   ANDROID_APK_MIN_ANDROID,
   ANDROID_APK_SIZE,
+  ANDROID_APK_STREAM_PATH,
   ANDROID_APK_VERSION,
   isApkDownloadConfigured,
 } from "@/lib/app-download";
@@ -79,7 +81,12 @@ export default function MobileAppPage() {
 
             <div className="mobile-app-actions">
               {configured ? (
-                <ApkDownloadButton href={ANDROID_APK_DOWNLOAD_URL} label="Download Android APK" />
+                <ApkDownloadButton
+                  href={ANDROID_APK_STREAM_PATH}
+                  fallbackHref={ANDROID_APK_DOWNLOAD_URL}
+                  fileName={ANDROID_APK_FILE_NAME}
+                  label="Download Android APK"
+                />
               ) : (
                 <span className="demo-cta-attention">
                   <Link className="button button-3d demo-cta-button mobile-app-download" href="/contact">
@@ -188,7 +195,13 @@ export default function MobileAppPage() {
             </ul>
             <div className="mobile-app-safety-actions">
               {configured ? (
-                <ApkDownloadButton href={ANDROID_APK_DOWNLOAD_URL} label="Download APK" className="apk-download-compact" />
+                <ApkDownloadButton
+                  href={ANDROID_APK_STREAM_PATH}
+                  fallbackHref={ANDROID_APK_DOWNLOAD_URL}
+                  fileName={ANDROID_APK_FILE_NAME}
+                  label="Download APK"
+                  className="apk-download-compact"
+                />
               ) : (
                 <Link className="button button-3d" href="/contact">
                   Talk to our team

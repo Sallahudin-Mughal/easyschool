@@ -11,11 +11,13 @@ import {
   SunIcon,
 } from "@/components/icons";
 
-const links = [
-  { label: "Product", href: "/#product" },
-  { label: "Modules", href: "/#modules" },
-  { label: "Roles", href: "/#roles" },
-  { label: "Pricing", href: "/#pricing" },
+type NavLink = { label: string; href: string; section?: string };
+
+const links: NavLink[] = [
+  { label: "Product", href: "/#product", section: "product" },
+  { label: "Modules", href: "/#modules", section: "modules" },
+  { label: "Roles", href: "/#roles", section: "roles" },
+  { label: "Pricing", href: "/#pricing", section: "pricing" },
   { label: "Mobile app", href: "/mobile-app" },
 ];
 
@@ -46,6 +48,7 @@ export function Brand() {
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
   const [dark, setDark] = useState(false);
+  const [activeSection, setActiveSection] = useState<string | null>(null);
   const toggle = useRef<HTMLButtonElement>(null);
   const pathname = usePathname();
 
@@ -82,6 +85,61 @@ export function SiteHeader() {
     return () => window.removeEventListener("resize", onResize);
   }, [open]);
 
+  // Highlight the section the visitor is looking at, so the current tab is clear.
+  useEffect(() => {
+    if (pathname !== "/") {
+      setActiveSection(null);
+      return;
+    }
+
+    const ids = links
+      .map((link) => link.section)
+      .filter((id): id is string => Boolean(id));
+    const sections = ids
+      .map((id) => document.getElementById(id))
+      .filter((el): el is HTMLElement => Boolean(el));
+    if (!sections.length) return;
+
+    let frame = 0;
+    const measure = () => {
+      frame = 0;
+      const offset = 100; // sticky header height + a little breathing room
+      let current: string | null = null;
+      for (const section of sections) {
+        if (section.getBoundingClientRect().top <= offset) current = section.id;
+      }
+      // The last section can sit above the offset once the page bottom is reached.
+      const last = sections[sections.length - 1];
+      const atBottom =
+        window.innerHeight + window.scrollY >=
+        document.documentElement.scrollHeight - 4;
+      if (atBottom && last.getBoundingClientRect().top < window.innerHeight) {
+        current = last.id;
+      }
+      setActiveSection(current);
+    };
+    const onScroll = () => {
+      if (frame) return;
+      frame = requestAnimationFrame(measure);
+    };
+
+    measure();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll);
+    return () => {
+      if (frame) cancelAnimationFrame(frame);
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+    };
+  }, [pathname]);
+
+  function isActive(link: NavLink) {
+    if (link.section) {
+      return pathname === "/" && activeSection === link.section;
+    }
+    return pathname === link.href || pathname.startsWith(`${link.href}/`);
+  }
+
   function changeTheme() {
     const value = !dark;
     setDark(value);
@@ -112,11 +170,21 @@ export function SiteHeader() {
           }}
         >
           <div className="nav-links">
-            {links.map((link) => (
-              <Link key={link.label} href={link.href}>
-                {link.label}
-              </Link>
-            ))}
+            {links.map((link) => {
+              const active = isActive(link);
+              return (
+                <Link
+                  key={link.label}
+                  href={link.href}
+                  className={active ? "is-active" : undefined}
+                  aria-current={
+                    active ? (link.section ? "location" : "page") : undefined
+                  }
+                >
+                  {link.label}
+                </Link>
+              );
+            })}
           </div>
           <div className="nav-tools">
             <button
@@ -126,7 +194,11 @@ export function SiteHeader() {
             >
               {dark ? <SunIcon size={17} strokeWidth={1.75} /> : <MoonIcon size={17} strokeWidth={1.75} />}
             </button>
-            <Link href="/login" className="nav-signin">
+            <Link
+              href="/login"
+              className={pathname === "/login" ? "nav-signin is-active" : "nav-signin"}
+              aria-current={pathname === "/login" ? "page" : undefined}
+            >
               Sign in
             </Link>
             <Link

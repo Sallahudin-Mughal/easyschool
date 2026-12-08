@@ -125,11 +125,13 @@ export default function Home() {
           <div className="section-head split reveal">
             <div>
               <span className="eyebrow">Plans for your school</span>
-              <h2>A clear plan for every stage.</h2>
+              <h2>Simple pricing for your whole school.</h2>
             </div>
             <p>
-              From a first classroom to a growing school network. Prices are
-              draft reference points while commercial terms are finalised.
+              From a first classroom to a growing school network. Every plan
+              starts with the same core, and yearly billing gives you two months
+              free. Prices are draft reference points while commercial terms are
+              finalised.
             </p>
           </div>
           <Pricing />
